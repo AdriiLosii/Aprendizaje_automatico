@@ -1,0 +1,40 @@
+1)
+- Por defecto:
+	En interfaz: se muestra la distancia a cada fantasma con su respectivo color, la puntuación y unos recuadros que muestran que fantamas han sido comidos.
+	EN terminal: nada
+- Con el argumento -n > 1:
+	En interfaz: nada nuevo
+	En terminal: printea la media de las puntuaciones, la puntuación de cada partida, el ratio de victorias y el record.
+- Con el argumento -l: Se modifica el mapa
+
+La posición inicial del Pac-Man se define en el layout como la letra 'P', en 'oneHunt.lay' se encuentra en las coordenadas (12,10) siendo (0,0) la esquina superior izquierda (sin contar las paredes).
+
+2)
+Un dato importante es la distancia a cada fantasma, con el cuál puede optimizar su movimiento para conseguir comerlos a todos.
+
+3) Pablou
+
+4)
+-Width/Height: Dimensiones del mapa
+-Pacman position: Posición de Pac-Man
+-Legal actions: Acciones posibles en la posición actual del robot
+-Pacman direction: Orientación actual del Pac-Man
+-Number of ghosts: Numero de fantasmas iniciales
+-Living ghosts: Lista booleana que indica si cada fantasma está vivo o no [??, Azul, Naranja(oscuro), Green, Naranja(claro)]
+-Ghosts positions: Lista de tuplas que indica la posición de cada fantasma [Azul, Naranja(oscuro), Verde, Naranja(claro)]
+-Ghosts directions: Lista de strings con la orientación actual de cada fantasma [Azul, Naranja(oscuro), Verde, Naranja(claro)]
+-Ghosts distances: Lista de enteros con la distancia entre Pac-Man y cada fantasma [Azul, Naranja(oscuro), Verde, Naranja(claro)]
+-Pac dots: Número de puntos de comida restantes
+-Distance nearest pac dots: Distancia hasta el punto de comida más cercano (None si no quedan)
+-Map: String de 'T's y 'F's que indica si hay un muro (T) o no (F)
+-Score: Puntuación actual
+
+Información importante:
+-Pacman position: Conocer la posición actual del Pac-Man para poder automatizarlo
+-Legal actions: Poder conocer que acciones puede realizar en cada instante
+-Pacman direction: Poder conocer la orientación del Pac-Man
+-Living ghosts: Saber qué fantasmas quedan vivos
+-Ghosts positions: Conocer las posiciones de cada fantasma
+-Ghosts distances: Conocer las distancias a cada fantasma
+-Distance nearest pac dots: Conocer la distancia al punto de comida más cercano
+-Score: Conocer la puntuación actual

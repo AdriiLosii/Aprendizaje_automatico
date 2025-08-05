@@ -1,0 +1,151 @@
+@relation 'pacman-info'
+@attribute pacmanX numeric
+@attribute pacmanY numeric
+@attribute pacmanOR {Stop, East, West, North, South}
+@attribute legalMove1 {Stop, East, West, North, South}
+@attribute legalMove2 {Stop, East, West, North, South}
+@attribute legalMove3 {Stop, East, West, North, South}
+@attribute legalMove4 {Stop, East, West, North, South}
+@attribute legalMove5 {Stop, East, West, North, South}
+@attribute ghost1alive {True, False}
+@attribute ghost2alive {True, False}
+@attribute ghost3alive {True, False}
+@attribute ghost4alive {True, False}
+@attribute ghost1X numeric
+@attribute ghost1Y numeric
+@attribute ghost2X numeric
+@attribute ghost2Y numeric
+@attribute ghost3X numeric
+@attribute ghost3Y numeric
+@attribute ghost4X numeric
+@attribute ghost4Y numeric
+@attribute ghost1distance numeric
+@attribute ghost2distance numeric
+@attribute ghost3distance numeric
+@attribute ghost4distance numeric
+@attribute nearestPacdot numeric
+@attribute score numeric
+@attribute actionTaken {Stop, East, West, North, South}
+@data
+1,11,Stop,Stop,East,South,None,None,True,True,True,True,6,5,6,9,8,11,14,6,11,7,7,18,14,0
+2,11,East,West,Stop,East,None,None,True,True,True,True,6,5,6,10,8,11,14,6,10,5,6,17,13,-1
+3,11,East,West,Stop,East,None,None,True,True,True,True,5,5,6,11,8,11,14,6,8,3,5,15,12,-2
+2,11,West,West,Stop,East,None,None,True,True,True,True,5,5,5,11,8,11,14,7,9,3,6,17,13,-3
+2,11,West,West,Stop,East,None,None,True,True,True,True,5,5,4,11,7,11,14,6,9,2,5,18,13,-4
+1,11,West,Stop,East,South,None,None,True,True,True,True,6,5,3,11,6,11,14,5,11,2,5,18,14,-5
+2,11,East,West,Stop,East,None,None,True,True,True,True,5,5,4,11,5,11,13,5,9,2,3,18,13,-6
+2,11,East,West,Stop,East,None,None,True,True,True,True,4,5,5,11,5,10,14,5,8,3,4,19,13,-7
+1,11,West,Stop,East,South,None,None,True,True,True,True,3,5,5,11,6,10,15,5,8,4,6,19,14,-8
+1,11,West,Stop,East,South,None,None,True,True,True,True,3,5,5,10,6,11,14,5,8,5,5,19,14,-9
+1,10,South,Stop,North,South,None,None,True,True,True,True,3,5,5,11,6,10,14,5,7,5,5,18,13,-10
+1,9,South,Stop,East,North,South,None,True,True,True,True,4,5,6,11,6,9,14,5,7,7,5,18,12,-11
+2,9,East,West,Stop,East,South,None,True,True,True,True,5,5,6,10,6,9,15,5,7,5,4,18,11,-12
+1,9,West,Stop,East,North,South,None,True,True,True,True,6,5,6,9,5,9,15,4,9,5,4,20,12,-13
+1,10,North,Stop,North,South,None,None,True,True,True,True,5,5,6,9,5,8,16,4,9,6,6,22,13,-14
+1,10,North,Stop,North,South,None,None,True,True,True,True,5,4,5,9,6,8,16,3,10,5,7,21,13,-15
+1,10,North,Stop,North,South,None,None,True,True,True,True,5,3,5,9,6,7,16,4,11,5,8,20,13,-16
+1,10,North,Stop,North,South,None,None,True,True,True,True,5,3,5,10,6,8,16,5,11,4,7,21,13,-17
+1,10,North,Stop,North,South,None,None,True,True,True,True,5,4,5,9,6,9,16,4,10,5,6,20,13,-18
+1,10,North,Stop,North,South,None,None,True,True,True,True,4,4,5,8,7,9,16,5,9,6,7,19,13,-19
+1,9,South,Stop,East,North,South,None,True,True,True,True,5,4,4,8,7,8,15,5,9,4,7,19,12,-20
+2,9,East,West,Stop,East,South,None,True,True,True,True,5,3,5,8,8,8,16,5,9,4,7,19,11,-21
+1,9,West,Stop,East,North,South,None,True,True,True,True,4,3,4,8,8,7,17,5,9,4,9,21,12,-22
+1,10,North,Stop,North,South,None,None,True,True,True,True,3,3,4,8,8,7,17,4,9,5,10,22,13,-23
+1,9,South,Stop,East,North,South,None,True,True,True,True,2,3,4,8,9,7,17,4,7,4,10,21,12,-24
+1,10,North,Stop,North,South,None,None,True,True,True,True,2,3,5,8,9,7,17,4,8,6,11,22,13,-25
+1,10,North,Stop,North,South,None,None,True,True,True,True,2,4,6,8,9,8,17,4,7,7,10,21,13,-26
+1,11,North,Stop,East,South,None,None,True,True,True,True,3,4,6,7,8,8,17,5,9,9,10,23,14,-27
+1,11,North,Stop,East,South,None,None,True,True,True,True,3,3,6,7,7,8,18,5,10,9,9,22,14,-28
+2,11,East,West,Stop,East,None,None,True,True,True,True,4,3,7,7,8,8,18,6,10,9,9,20,13,-29
+2,11,East,West,Stop,East,None,None,True,True,True,True,4,4,7,8,8,8,18,7,9,8,9,20,13,-30
+3,11,East,West,Stop,East,None,None,True,True,True,True,4,5,7,7,8,7,18,7,7,8,9,18,12,-31
+3,11,East,West,Stop,East,None,None,True,True,True,True,5,5,6,7,8,7,18,8,8,7,9,17,12,-32
+4,11,East,West,Stop,East,None,None,True,True,True,True,5,5,5,7,8,6,17,8,7,5,9,17,11,-33
+5,11,East,West,Stop,East,South,None,True,True,True,True,5,5,5,7,9,6,18,8,6,4,9,15,10,-34
+4,11,West,West,Stop,East,None,None,True,True,True,True,5,5,5,7,9,5,17,8,7,5,11,15,11,-35
+1,11,Stop,Stop,East,South,None,None,True,True,True,True,6,5,6,9,8,11,14,6,11,7,7,18,14,0
+1,11,Stop,Stop,East,South,None,None,True,True,True,True,6,5,6,8,8,11,14,6,11,8,7,19,14,-1
+1,11,Stop,Stop,East,South,None,None,True,True,True,True,5,5,6,9,8,11,14,5,10,7,7,20,14,-2
+1,11,Stop,Stop,East,South,None,None,True,True,True,True,5,4,5,9,7,11,15,5,11,6,6,21,14,-3
+1,10,South,Stop,North,South,None,None,True,True,True,True,5,3,4,9,6,11,16,5,11,4,6,21,13,-4
+1,10,South,Stop,North,South,None,None,True,True,True,True,6,3,5,9,6,10,17,5,12,5,5,22,13,-5
+1,10,South,Stop,North,South,None,None,True,True,True,True,6,3,5,8,6,11,18,5,12,6,6,21,13,-6
+1,11,North,Stop,East,South,None,None,True,True,True,True,5,3,5,9,7,11,17,5,12,6,6,21,14,-7
+1,10,South,Stop,North,South,None,None,True,True,True,True,4,3,5,8,6,11,16,5,10,6,6,21,13,-8
+1,10,South,Stop,North,South,None,None,True,True,True,True,3,3,5,9,6,11,16,4,9,5,6,22,13,-9
+1,10,South,Stop,North,South,None,None,True,True,True,True,4,3,4,9,6,10,16,3,10,4,5,21,13,-10
+1,10,South,Stop,North,South,None,None,True,True,True,True,5,3,4,9,6,9,15,3,11,4,6,22,13,-11
+1,10,South,Stop,North,South,None,None,True,True,True,True,5,4,4,9,7,9,16,3,10,4,7,22,13,-12
+1,9,South,Stop,East,North,South,None,True,True,True,True,5,3,3,9,6,9,16,3,10,2,5,22,12,-13
+1,9,South,Stop,East,North,South,None,True,True,True,True,6,3,2,9,6,10,17,3,11,1,6,21,12,-14
+1,11,Stop,Stop,East,South,None,None,True,True,True,True,6,5,6,9,8,11,14,6,11,7,7,18,14,0
+1,10,South,Stop,North,South,None,None,True,True,True,True,6,5,6,10,9,11,14,6,10,5,9,17,13,-1
+1,10,South,Stop,North,South,None,None,True,True,True,True,7,5,5,10,8,11,14,6,11,4,8,17,13,-2
+1,10,South,Stop,North,South,None,None,True,True,True,True,8,5,5,9,8,11,14,6,12,5,8,16,13,-3
+1,10,South,Stop,North,South,None,None,True,True,True,True,8,4,5,8,9,11,14,7,13,6,9,16,13,-4
+1,10,South,Stop,North,South,None,None,True,True,True,True,7,4,6,8,8,11,14,7,12,7,8,17,13,-5
+1,10,South,Stop,North,South,None,None,True,True,True,True,7,3,7,8,8,11,14,6,13,8,8,17,13,-6
+1,9,South,Stop,East,North,South,None,True,True,True,True,7,4,7,8,9,11,14,6,11,7,10,16,12,-7
+1,8,South,Stop,East,North,South,None,True,True,True,True,7,3,6,8,9,11,14,6,11,5,11,15,11,-8
+1,9,North,Stop,East,North,South,None,True,True,True,True,7,4,7,8,10,11,14,6,11,7,11,16,12,-9
+2,9,East,West,Stop,East,South,None,True,True,True,True,7,5,6,8,11,11,14,6,9,5,11,15,11,-10
+3,9,East,West,Stop,East,South,None,True,True,True,True,8,5,6,7,11,10,14,6,9,5,9,14,10,-11
+3,8,South,West,Stop,East,North,South,True,True,True,True,8,6,6,8,11,11,14,6,7,3,11,13,9,-12
+4,8,East,West,Stop,East,North,South,True,True,True,True,9,6,7,8,11,10,14,6,7,3,9,13,8,-13
+3,8,West,West,Stop,East,North,South,True,True,True,True,10,6,7,7,11,11,14,5,9,5,11,13,9,-14
+3,7,South,West,Stop,East,North,None,True,True,True,True,9,6,8,7,11,10,13,5,7,5,11,12,8,-15
+4,7,East,West,Stop,East,North,None,True,True,True,True,8,6,7,7,11,11,13,5,5,3,11,11,7,-16
+4,7,East,West,Stop,East,North,None,True,True,True,True,9,6,7,8,11,10,13,5,6,4,10,11,7,-17
+3,7,West,West,Stop,East,North,None,True,True,True,True,8,6,7,9,11,9,13,5,6,6,10,11,8,-18
+2,7,West,West,Stop,East,North,None,True,True,True,True,8,6,8,9,12,9,12,5,7,8,12,12,9,-19
+3,7,East,West,Stop,East,North,None,True,True,True,True,8,6,8,9,13,9,12,5,6,7,12,11,8,-20
+2,7,West,West,Stop,East,North,None,True,True,True,True,9,6,8,8,13,9,12,5,8,7,13,13,9,-21
+3,7,East,West,Stop,East,North,None,True,True,True,True,9,5,9,8,13,8,13,5,8,7,11,11,8,-22
+3,8,North,West,Stop,East,North,South,True,True,True,True,8,5,9,8,13,8,12,5,8,6,10,13,9,-23
+3,9,North,West,Stop,East,South,None,True,True,True,True,8,5,10,8,13,7,13,5,9,8,12,13,10,-24
+4,9,East,West,Stop,East,South,None,True,True,True,True,8,6,10,8,13,7,12,5,7,7,11,12,9,-25
+5,9,East,West,Stop,East,North,South,True,True,True,True,8,7,10,7,12,7,12,5,5,7,9,10,8,-26
+5,10,North,Stop,East,North,South,None,True,True,True,True,7,7,9,7,13,7,11,5,5,7,11,10,9,-27
+5,11,North,West,Stop,East,South,None,True,True,True,True,6,7,9,6,13,7,10,5,5,9,12,10,10,-28
+5,11,North,West,Stop,East,South,None,True,True,True,True,6,7,10,6,13,7,9,5,5,10,12,9,10,-29
+6,11,East,West,Stop,East,South,None,True,True,True,True,5,7,10,7,14,7,9,6,5,8,12,9,9,-30
+6,11,East,West,Stop,East,South,None,True,True,True,True,4,7,10,7,13,7,10,6,6,8,11,10,9,-31
+6,11,East,West,Stop,East,South,None,True,True,True,True,3,7,10,7,13,8,10,5,7,8,10,11,9,-32
+6,11,East,West,Stop,East,South,None,True,True,True,True,3,7,10,6,13,9,11,5,7,9,9,11,9,-33
+6,10,South,West,Stop,North,South,None,True,True,True,True,3,8,10,5,13,8,11,5,5,9,9,11,8,-34
+6,10,South,West,Stop,North,South,None,True,True,True,True,3,9,10,5,13,7,11,4,4,9,10,11,8,-35
+6,9,South,West,Stop,East,North,South,True,True,True,True,3,9,10,4,13,8,11,4,3,9,8,10,7,-36
+6,10,North,West,Stop,North,South,None,True,True,True,True,3,9,10,3,13,9,11,4,4,11,8,10,8,-37
+6,9,South,West,Stop,East,North,South,True,True,True,True,3,8,9,3,13,8,11,5,4,9,8,8,7,-38
+6,8,South,West,Stop,East,North,South,True,True,True,True,4,8,10,3,14,8,10,5,2,9,8,6,6,-39
+6,7,South,West,Stop,East,North,None,True,True,True,True,4,9,11,3,13,8,9,5,4,9,8,4,5,-40
+5,7,West,West,Stop,East,North,None,True,True,True,True,5,9,11,4,13,9,8,5,2,9,10,4,6,-41
+4,7,West,West,Stop,East,North,None,True,True,True,True,5,9,11,3,13,9,8,6,3,11,11,5,7,-42
+4,8,North,West,Stop,East,North,South,True,True,True,True,4,9,11,3,14,9,8,6,1,12,11,7,8,-43
+3,8,West,West,Stop,East,North,South,True,True,True,True,5,9,11,3,14,10,9,6,3,13,13,7,9,-44
+3,9,North,West,Stop,East,South,None,True,True,True,True,5,8,10,3,14,9,8,6,3,13,11,8,10,-45
+2,9,West,West,Stop,East,South,None,True,True,True,True,6,8,10,3,14,9,8,6,5,14,12,8,11,-46
+3,9,East,West,Stop,East,South,None,True,True,True,True,6,9,10,3,13,9,8,7,3,13,10,7,10,-47
+4,9,East,West,Stop,East,South,None,True,True,True,True,6,9,10,3,14,9,8,7,2,12,10,7,9,-48
+4,9,East,West,Stop,East,South,None,True,True,True,True,6,9,10,4,14,10,8,6,2,11,11,6,9,-49
+4,9,East,West,Stop,East,South,None,True,True,True,True,6,9,10,4,14,9,8,7,2,11,10,7,9,-50
+5,9,East,West,Stop,East,North,South,True,True,True,True,6,9,11,4,14,9,8,6,1,11,9,6,8,-51
+5,10,North,Stop,East,North,South,None,True,True,True,True,6,8,10,4,15,9,8,6,3,11,11,6,9,-52
+5,9,South,West,Stop,East,North,South,True,True,True,True,6,7,10,5,15,9,8,7,3,9,10,4,8,-53
+5,8,South,West,Stop,East,North,South,True,True,True,True,5,7,10,5,16,9,8,8,1,8,12,2,7,-54
+5,7,South,West,Stop,East,North,None,False,True,True,True,1,1,11,5,17,9,7,8,None,8,14,4,6,145
+4,7,West,West,Stop,East,North,None,False,True,True,True,1,1,10,5,16,9,7,9,None,8,14,4,7,144
+4,8,North,West,Stop,East,North,South,False,True,True,True,1,1,11,5,17,9,6,9,None,10,14,4,8,143
+5,8,East,West,Stop,East,North,South,False,True,True,True,1,1,12,5,18,9,7,9,None,10,14,3,7,142
+6,8,East,West,Stop,East,North,South,False,True,True,True,1,1,12,5,18,8,7,9,None,9,12,1,6,141
+5,8,West,West,Stop,East,North,South,False,True,True,True,1,1,11,5,18,7,7,8,None,9,14,3,7,140
+6,8,East,West,Stop,East,North,South,False,True,True,True,1,1,11,4,18,6,7,9,None,9,14,1,6,139
+5,8,West,West,Stop,East,North,South,False,True,True,True,1,1,11,5,18,5,6,9,None,9,16,2,7,138
+4,8,West,West,Stop,East,North,South,False,True,True,True,1,1,11,4,18,4,6,9,None,11,18,3,8,137
+5,8,East,West,Stop,East,North,South,False,True,True,True,1,1,11,5,18,3,6,9,None,9,18,1,7,136
+5,9,North,West,Stop,East,North,South,False,True,True,True,1,1,12,5,18,3,6,8,None,11,19,3,8,135
+5,8,South,West,Stop,East,North,South,False,True,True,True,1,1,12,5,18,4,7,8,None,10,17,3,7,134
+5,9,North,West,Stop,East,North,South,False,True,True,True,1,1,12,5,18,4,7,9,None,11,18,3,8,133
+5,10,North,Stop,East,North,South,None,False,True,True,True,1,1,12,5,17,4,7,8,None,12,18,3,9,132
+5,10,North,Stop,East,North,South,None,False,True,True,True,1,1,11,5,17,4,7,9,None,11,18,4,9,131
+6,10,East,West,Stop,North,South,None,False,True,True,True,1,1,11,5,17,5,7,8,None,10,16,4,8,130
